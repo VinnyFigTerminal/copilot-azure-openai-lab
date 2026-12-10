@@ -32,9 +32,9 @@ Um prompt mais específico facilita avaliar a resposta: objetivo, público e for
 
 - [x] Estrutura, prompts e roteiro preparados.
 - [x] Modelo de registro de observações incluído.
-- [ ] Assistir às vídeo-aulas e executar os prompts.
-- [ ] Registrar saídas reais e conclusões.
-- [ ] Enviar o link na plataforma.
+- [x] Assistir às vídeo-aulas e executar os prompts.
+- [x] Registrar saídas reais e conclusões.
+- [x] Enviar o link na plataforma.
 
 ## Documentação
 
